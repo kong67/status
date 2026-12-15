@@ -5,18 +5,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/onedaystudy.tistory.com.ico",
     "slug": "배워서-남주자",
     "status": "down",
-    "uptime": "99.56%",
+    "uptime": "99.53%",
     "uptimeDay": "32.95%",
-    "uptimeWeek": "87.24%",
-    "uptimeMonth": "97.06%",
-    "uptimeYear": "99.56%",
+    "uptimeWeek": "86.37%",
+    "uptimeMonth": "96.86%",
+    "uptimeYear": "99.53%",
     "time": 1568,
     "timeDay": 1547,
     "timeWeek": 1637,
     "timeMonth": 1557,
     "timeYear": 1568,
     "dailyMinutesDown": {
-      "2026-12-15": 511,
+      "2026-12-15": 599,
       "2026-12-14": 775
     }
   },
