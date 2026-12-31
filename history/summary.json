@@ -4,17 +4,17 @@
     "url": "https://onedaystudy.tistory.com",
     "icon": "https://icons.duckduckgo.com/ip3/onedaystudy.tistory.com.ico",
     "slug": "배워서-남주자",
-    "status": "down",
-    "uptime": "98.20%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "87.24%",
-    "uptimeMonth": "87.16%",
-    "uptimeYear": "98.20%",
-    "time": 1570,
-    "timeDay": 1017,
-    "timeWeek": 1578,
-    "timeMonth": 1594,
-    "timeYear": 1570,
+    "status": "up",
+    "uptime": "98.10%",
+    "uptimeDay": "77.85%",
+    "uptimeWeek": "84.08%",
+    "uptimeMonth": "86.43%",
+    "uptimeYear": "98.10%",
+    "time": 1569,
+    "timeDay": 1173,
+    "timeWeek": 1553,
+    "timeMonth": 1587,
+    "timeYear": 1569,
     "dailyMinutesDown": {
       "2026-12-15": 966,
       "2026-12-14": 775,
@@ -27,7 +27,7 @@
       "2026-12-26": 305,
       "2026-12-28": 522,
       "2026-12-29": 460,
-      "2026-12-31": 0
+      "2026-12-31": 319
     }
   },
   {
